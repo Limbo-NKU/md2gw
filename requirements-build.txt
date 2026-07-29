@@ -1,0 +1,5 @@
+# md2gongwen 打包工具依赖（PyInstaller）
+# 5.13.x 是最后一个同时支持 Python 3.7 的 PyInstaller 版本
+pyinstaller==5.13.0
+# 通过 -r 引入运行时依赖
+-r requirements.txt

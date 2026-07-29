@@ -1,0 +1,8 @@
+# md2gongwen 运行时依赖（目标 Python ≥ 3.7）
+# 锁定到最后一个支持 Python 3.7 的版本，避免 3.7 离线机 pip 解析失败
+python-docx==1.1.0
+markdown-it-py==2.2.0
+requests==2.31.0
+typing-extensions==4.7.1  # python-docx 1.1 的隐式依赖
+# Pillow 可选：仅在需要图片等比缩放时使用，当前代码未直接 import
+# Pillow==9.5.0

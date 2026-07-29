@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 离线 wheels（重新跑 download_wheels.sh 即可重新生成）
+offline/wheels/
+wheels/
+
+# WorkBuddy 工作目录（含 memory 等内部数据）
+.workbuddy/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志/临时
+*.log
+*.tmp
+*.bak
+
+# 大型示例
+examples/sample_old.docx
